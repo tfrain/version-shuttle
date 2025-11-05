@@ -1,10 +1,10 @@
-# Version Shuttle README
+# Branch Shuttle README
 
 [![Version](https://img.shields.io/visual-studio-marketplace/v/tfrain.branch-shuttle.png)](https://marketplace.visualstudio.com/items?itemName=tfrain.branch-shuttle)
 [![Installs](https://img.shields.io/visual-studio-marketplace/i/tfrain.branch-shuttle.png)](https://marketplace.visualstudio.com/items?itemName=tfrain.branch-shuttle)
 [![Rating](https://img.shields.io/visual-studio-marketplace/r/tfrain.branch-shuttle.png)](https://marketplace.visualstudio.com/items?itemName=tfrain.branch-shuttle)
 
-This extension lists and manages versions(branches) of your web programe, it named as version shuttle, as it thinks a branch as a version. if you are blighted by maintaining a multi-verison program -- such as a tob web repo, this extension might come in handy for you !
+This extension lists and manages versions(branches) of your web programe, it named as Branch Shuttle, as it thinks a branch as a version. if you are blighted by maintaining a multi-verison program -- such as a tob web repo, this extension might come in handy for you !
 
 ## Features
 

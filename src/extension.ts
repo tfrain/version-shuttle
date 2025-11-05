@@ -33,7 +33,7 @@ export function activate(context: vscode.ExtensionContext) {
 	const branchItems = new BranchItems(git, branchStore);
 	vscode.window.registerTreeDataProvider('Branch-Select', branchItems);
 
-	console.log('Version Shuttle is now active!');
+	console.log('Branch Shuttle is now active!');
 
 	const fileExplorer = new FileExplorer(context, branchStore, git);
 	vscode.window.registerTreeDataProvider('fileExplorer', fileExplorer);
